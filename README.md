@@ -10,54 +10,11 @@ It is designed for **demonstration, experimentation, and academic prototyping** 
 The project focuses on developing and testing algorithm modules related to smart tourism services, including:
 
 - User profiling and preference modeling  
-- Tourist attraction recommendation  
 - Travel itinerary planning and optimization  
-- Similarity calculation and ranking  
-- Data preprocessing and feature engineering  
+- Filter reviews
+- Marker map
 
 This repository serves as the **algorithm layer** of the system and can be integrated into backend services in future deployments.
-
----
-
-## 📂 Project Structure
-
-Example structure of the repository:
-
-```
-tourism-support-system-algorithm-demo/
-│
-├── data/              # Sample datasets and input data
-├── algorithms/        # Core algorithm implementations
-├── utils/             # Helper and utility functions
-├── experiments/       # Testing scripts and experiments
-├── requirements.txt   # Project dependencies
-└── main.py            # Demo entry point
-```
-
-> The structure may evolve as the project grows.
-
----
-
-## ⚙️ Requirements
-
-- Python 3.8 or higher  
-- Install dependencies using:
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## ▶️ How to Run the Demo
-
-Run the demo program with:
-
-```bash
-python main.py
-```
-
-Make sure all required dependencies are installed before execution.
 
 ---
 
